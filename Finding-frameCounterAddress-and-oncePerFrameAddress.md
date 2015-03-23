@@ -7,6 +7,10 @@ If you decide that you don't need these addresses, you can leave them as `nil`:
 
 ## Do you need to set these addresses?
 
+If you are using the layouts as-is, without substantially changing the code, then you can just run the script and see if you get an error telling you to set these addresses. (Note: The latest Lua error appears BELOW previous errors in the Lua Engine window.)
+
+If you are editing the code, you might want an idea of what the addresses are used for:
+
 ### frameCounterAddress
 
 * If you want to display something like the change in your position between frames n and n+1, then the code probably needs to know Dolphin's frame count to report it accurately.
@@ -39,9 +43,9 @@ Now advance your Dolphin game by 5 frames again. Hopefully an entry will appear 
 
 Right-click that entry and choose "Show this address in the disassembler". Again, look at the top of the dialog to find `Dolphin.exe+` followed by a hex address. Use that hex address as the **oncePerFrameAddress**.
 
-Since addresses are written in hex, make sure you have the `0x` before the actual number.
-
 ### Example values
+
+Since addresses are written in hex, make sure you have the `0x` before the actual number.
 
 Dolphin 4.0-2826:
 
